@@ -1,0 +1,35 @@
+case=issue-holder-field result=temMALFORMED expected=temMALFORMED status=PASS
+case=issue-self-claw result=temBAD_AMOUNT expected=temBAD_AMOUNT status=PASS
+case=issue-xrp-claw result=temBAD_AMOUNT expected=temBAD_AMOUNT status=PASS
+case=issue-zero result=temBAD_AMOUNT expected=temBAD_AMOUNT status=PASS
+case=issue-ok result=tesSUCCESS expected=tesSUCCESS status=PASS
+case=mpt-disabled result=temDISABLED expected=temDISABLED status=PASS
+case=mpt-no-holder result=temMALFORMED expected=temMALFORMED status=PASS
+case=mpt-self-holder result=temMALFORMED expected=temMALFORMED status=PASS
+case=mpt-over-max result=temBAD_AMOUNT expected=temBAD_AMOUNT status=PASS
+case=mpt-ok result=tesSUCCESS expected=tesSUCCESS status=PASS
+case=no-allow-clawback result=tecNO_PERMISSION expected=tecNO_PERMISSION status=PASS
+case=nofreeze-blocks result=tecNO_PERMISSION expected=tecNO_PERMISSION status=PASS
+case=no-line result=tecNO_LINE expected=tecNO_LINE status=PASS
+case=sign-mismatch-pos result=tecNO_PERMISSION expected=tecNO_PERMISSION status=PASS
+case=sign-mismatch-neg result=tecNO_PERMISSION expected=tecNO_PERMISSION status=PASS
+case=zero-holds result=tecINSUFFICIENT_FUNDS expected=tecINSUFFICIENT_FUNDS status=PASS
+case=issue-preclaim-ok result=tesSUCCESS expected=tesSUCCESS status=PASS
+case=mpt-issuance-missing result=tecOBJECT_NOT_FOUND expected=tecOBJECT_NOT_FOUND status=PASS
+case=mpt-cannot-clawback result=tecNO_PERMISSION expected=tecNO_PERMISSION status=PASS
+case=mpt-wrong-issuer result=tecNO_PERMISSION expected=tecNO_PERMISSION status=PASS
+case=mpt-token-missing result=tecOBJECT_NOT_FOUND expected=tecOBJECT_NOT_FOUND status=PASS
+case=mpt-preclaim-ok result=tesSUCCESS expected=tesSUCCESS status=PASS
+case=account-deletion-holder-gone result=terNO_ACCOUNT expected=terNO_ACCOUNT status=PASS
+case=pseudo-holder-sav result=tecPSEUDO_ACCOUNT expected=tecPSEUDO_ACCOUNT status=PASS
+case=amm-holder result=tecAMM_ACCOUNT expected=tecAMM_ACCOUNT status=PASS
+case=claw-capped-at-spendable result=60 expected=60 status=PASS
+case=claw-full result=100 expected=100 status=PASS
+case=resource-exhaustion-1000-claws result=1000 expected=1000 status=PASS
+case=resource-exhaustion-fee-bound result=50 expected=50 status=PASS
+case=manifest-report.md result=fb33f17080b14858c42a1d828c3ff595ca8552a25a0fda5f7d5ffef263f7bd5c expected=fb33f17080b14858c42a1d828c3ff595ca8552a25a0fda5f7d5ffef263f7bd5c status=PASS
+case=manifest-README.md result=80f2cc3bb8b5fc2772334f421785f2f1395da1247e377ad08167440553559642 expected=80f2cc3bb8b5fc2772334f421785f2f1395da1247e377ad08167440553559642 status=PASS
+case=manifest-tamper-detected result=True expected=True status=PASS
+manifest-tamper recorded=fb33f17080b14858c42a1d828c3ff595ca8552a25a0fda5f7d5ffef263f7bd5c actual=5f63f25878d2c4cb66308214a2077ed4adf4680698f2474dd29286b4198b4247
+cases=32 passed=32
+harness=PASS
